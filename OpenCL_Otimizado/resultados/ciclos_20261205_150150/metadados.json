@@ -1,0 +1,16 @@
+{
+  "images": [
+    "/home/joao/HPC/OpenCL/imagens_envio/potm2608.ppm",
+    "/home/joao/HPC/OpenCL/imagens_envio/potm2608a.ppm",
+    "/home/joao/HPC/OpenCL/imagens_envio/potm2608b.ppm",
+    "/home/joao/HPC/OpenCL/imagens_envio/potm2608c.ppm",
+    "/home/joao/HPC/OpenCL/imagens_envio/potm2608d.ppm",
+    "/home/joao/HPC/OpenCL/imagens_envio/potm2608e.ppm",
+    "/home/joao/HPC/OpenCL/imagens_envio/potm2608f.ppm",
+    "/home/joao/HPC/OpenCL/imagens_envio/potm2608g.ppm",
+    "/home/joao/HPC/OpenCL/imagens_envio/potm2608h.ppm",
+    "/home/joao/HPC/OpenCL/imagens_envio/potm2608i.ppm"
+  ],
+  "cycles": 3,
+  "output": "/dev/shm/octree_saida.ppm"
+}

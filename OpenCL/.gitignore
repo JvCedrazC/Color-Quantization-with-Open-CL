@@ -1,0 +1,5 @@
+# Entrada e saida de imagens grandes ficam fora do Git.
+*.ppm
+imagens_envio/
+octree_naive
+__pycache__/

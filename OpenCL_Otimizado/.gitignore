@@ -1,0 +1,5 @@
+*.ppm
+imagens_envio/
+octree_otimizada
+versoes/octree_serial
+__pycache__/

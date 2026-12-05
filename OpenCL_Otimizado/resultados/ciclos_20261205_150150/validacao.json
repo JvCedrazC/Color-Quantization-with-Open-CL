@@ -1,0 +1,23 @@
+{
+  "comparacoes_exatas": 96,
+  "original": "/home/joao/HPC/Unidade_2/color_quantization_cedraz/color_quant.c",
+  "casos": [
+    "uniforme",
+    "aleatoria",
+    "empates",
+    "binario_espaco"
+  ],
+  "paletas": [
+    1,
+    4,
+    16
+  ],
+  "locais": [
+    32,
+    64,
+    128,
+    256,
+    512
+  ],
+  "resultado": "OK"
+}
